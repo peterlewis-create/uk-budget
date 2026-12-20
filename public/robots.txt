@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://peterlewis-create.github.io/uk-budget/sitemap.xml
-
